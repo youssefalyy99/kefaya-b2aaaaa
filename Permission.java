@@ -1,4 +1,4 @@
-
+package finalproject;
 
 public enum Permission {
     MANAGE_USERS,
